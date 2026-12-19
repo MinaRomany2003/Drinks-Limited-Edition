@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Healthy Drink</title>
+  <meta name="theme-color" content="#EAF4FB">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/customer.css">
+</head>
+<body>
+  <header class="cu-top">
+    <div class="brand"><span class="brand-dot" aria-hidden="true"></span>
+      <div><strong id="shop-title">Healthy Drink</strong><small id="table-chip"></small></div></div>
+    <button class="btn small lang-btn" type="button"></button>
+  </header>
+
+  <!-- القايمة -->
+  <div id="menu-view">
+    <p id="cu-closed" class="cu-closed" data-i18n="cu_closed" hidden></p>
+    <nav id="cu-cats" class="cu-cats" aria-label="Categories"></nav>
+    <div id="cu-subs" class="chips cu-subs"></div>
+    <main id="cu-items" class="cu-items"></main>
+    <div id="cu-bar" class="cu-bar" hidden><button id="cu-open-cart" class="btn primary" type="button"></button></div>
+  </div>
+
+  <!-- متابعة حالة الأوردر -->
+  <section id="track-view" class="track" hidden></section>
+
+  <!-- ورقة الأوردر (بتفتح من تحت) -->
+  <dialog id="sheet" class="sheet"></dialog>
+  <div id="toast" class="toast" role="status"></div>
+
+  <script type="module" src="js/customer-app.js"></script>
+</body>
+</html>
