@@ -1,0 +1,11 @@
+/* ===== شاشة الباريستا: كروت كبيرة وواضحة (ثيم داكن) ===== */
+.queue { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; padding: 1rem; align-content: start; }
+.bq-card { background: var(--card); border: 1px solid var(--sky-line); border-top: 5px solid var(--brick); border-radius: 16px; padding: 1rem; display: flex; flex-direction: column; gap: .4rem; animation: pop .3s ease; }
+.bq-head { display: flex; justify-content: space-between; align-items: baseline; }
+.bq-no { font-size: 2.4rem; font-weight: 800; color: var(--brick-hi); line-height: 1; }
+.bq-meta { color: var(--sky-deep); font-size: .95rem; }
+.bq-line { font-size: 1.25rem; font-weight: 700; }
+.bq-note { color: var(--brick-hi); font-size: 1.05rem; font-weight: 700; padding-inline-start: 1rem; }
+.bq-onote { border: 2px solid var(--brick); border-radius: 10px; padding: .3rem .6rem; font-weight: 700; }
+.bq-card .btn.primary { margin-top: auto; padding: .8rem; font-size: 1.1rem; }
+.bq-empty { grid-column: 1 / -1; text-align: center; padding: 4rem 0; }
